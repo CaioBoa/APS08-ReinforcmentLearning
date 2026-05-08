@@ -1,0 +1,10 @@
+version,grid,suffix,total_timesteps,final_ep_rew,best_ep_rew,final_ep_len,final_explained_var,final_entropy_loss,time_elapsed_s,log_path
+v2,5x5,curriculum_20260430_084531,606208,-,-,-,0.940,-0.518,400,v2\log\ppo_cpp_v2_phase5_curriculum_20260430_084531
+v2,10x10,curriculum_20260430_084531,2113536,-,-,-,0.887,-0.704,1201,v2\log\ppo_cpp_v2_phase10_curriculum_20260430_084531
+v2,20x20,curriculum_20260430_084531,5128192,-,-,-,0.994,-0.636,5172,v2\log\ppo_cpp_v2_phase20_curriculum_20260430_084531
+v3,5x5,curriculum_20260507_111738,606208,-,-,-,0.944,-0.543,1419,v3\log\ppo_cpp_v3_phase5_curriculum_20260507_111738
+v3,10x10,curriculum_20260507_111738,2113536,-,-,-,0.944,-0.511,2881,v3\log\ppo_cpp_v3_phase10_curriculum_20260507_111738
+v3,20x20,curriculum_20260507_111738,5128192,-,-,-,0.993,-0.483,7110,v3\log\ppo_cpp_v3_phase20_curriculum_20260507_111738
+v4,5x5,stage1,1007616,29.18,29.29,23.09,0.992,-0.087,1813,v4\log\ppo_cpp_v4_5_3_100_1000000_20260508_124800_stage1
+v4,10x10,stage2,4005888,84.96,85.16,99.40,0.976,-0.115,4721,v4\log\ppo_cpp_v4_10_12_600_4000000_20260508_131828_stage2
+v4,20x20,,3006464,230.06,290.72,602.40,0.994,-0.435,3470,v4\log\ppo_cpp_v4_20_50_2400_3000000_20260508_181233

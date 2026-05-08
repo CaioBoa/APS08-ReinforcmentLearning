@@ -1,0 +1,226 @@
+{
+  "metadata": {
+    "version": "v3",
+    "timestamp": "20260508_194957",
+    "model_paths": {
+      "5": "data/ppo_cpp_v3_phase20_curriculum_20260507_111738.zip",
+      "10": "data/ppo_cpp_v3_phase20_curriculum_20260507_111738.zip",
+      "20": "data/ppo_cpp_v3_phase20_curriculum_20260507_111738.zip"
+    },
+    "episodes_per_run": 100,
+    "runs": 5,
+    "deterministic": false
+  },
+  "phases": {
+    "5": {
+      "config": {
+        "size": 5,
+        "obs_quantity": 3,
+        "max_steps": 200
+      },
+      "runs": [
+        {
+          "full_rate": 45.0,
+          "avg_cov": 92.90909090909092,
+          "std_cov": 10.781833512176746,
+          "min_cov": 27.27272727272727,
+          "max_cov": 100.0,
+          "avg_steps": 132.0
+        },
+        {
+          "full_rate": 43.0,
+          "avg_cov": 92.04545454545455,
+          "std_cov": 13.611720156535496,
+          "min_cov": 22.727272727272727,
+          "max_cov": 100.0,
+          "avg_steps": 134.53
+        },
+        {
+          "full_rate": 42.0,
+          "avg_cov": 91.95454545454545,
+          "std_cov": 12.27870224924523,
+          "min_cov": 27.27272727272727,
+          "max_cov": 100.0,
+          "avg_steps": 136.51
+        },
+        {
+          "full_rate": 43.0,
+          "avg_cov": 93.04545454545455,
+          "std_cov": 10.071131314326767,
+          "min_cov": 31.818181818181817,
+          "max_cov": 100.0,
+          "avg_steps": 132.33
+        },
+        {
+          "full_rate": 45.0,
+          "avg_cov": 93.13636363636364,
+          "std_cov": 11.031416443971763,
+          "min_cov": 27.27272727272727,
+          "max_cov": 100.0,
+          "avg_steps": 132.98
+        }
+      ],
+      "aggregated": {
+        "full_rate_mean": 43.6,
+        "full_rate_std": 1.2000000000000002,
+        "avg_cov_mean": 92.61818181818182,
+        "avg_cov_std": 0.5107117056432074,
+        "std_cov_mean": 11.5549607352512,
+        "std_cov_std": 1.2512102281000683,
+        "min_cov_mean": 27.27272727272727,
+        "min_cov_std": 2.8747978728803445,
+        "max_cov_mean": 100.0,
+        "max_cov_std": 0.0,
+        "avg_steps_mean": 133.67000000000002,
+        "avg_steps_std": 1.6652807571097392,
+        "full_rates": [
+          45.0,
+          43.0,
+          42.0,
+          43.0,
+          45.0
+        ]
+      }
+    },
+    "10": {
+      "config": {
+        "size": 10,
+        "obs_quantity": 12,
+        "max_steps": 400
+      },
+      "runs": [
+        {
+          "full_rate": 6.0,
+          "avg_cov": 91.29545454545455,
+          "std_cov": 14.730025696677973,
+          "min_cov": 1.1363636363636365,
+          "max_cov": 100.0,
+          "avg_steps": 388.43
+        },
+        {
+          "full_rate": 9.0,
+          "avg_cov": 91.875,
+          "std_cov": 10.577799875522867,
+          "min_cov": 29.545454545454547,
+          "max_cov": 100.0,
+          "avg_steps": 379.61
+        },
+        {
+          "full_rate": 8.0,
+          "avg_cov": 91.19318181818181,
+          "std_cov": 13.538832083069563,
+          "min_cov": 19.318181818181817,
+          "max_cov": 100.0,
+          "avg_steps": 388.18
+        },
+        {
+          "full_rate": 7.000000000000001,
+          "avg_cov": 94.0340909090909,
+          "std_cov": 5.977261925327261,
+          "min_cov": 64.77272727272727,
+          "max_cov": 100.0,
+          "avg_steps": 385.56
+        },
+        {
+          "full_rate": 11.0,
+          "avg_cov": 92.65909090909092,
+          "std_cov": 12.673812233457053,
+          "min_cov": 5.681818181818182,
+          "max_cov": 100.0,
+          "avg_steps": 376.75
+        }
+      ],
+      "aggregated": {
+        "full_rate_mean": 8.2,
+        "full_rate_std": 1.7204650534085253,
+        "avg_cov_mean": 92.21136363636364,
+        "avg_cov_std": 1.0499065287006584,
+        "std_cov_mean": 11.499546362810943,
+        "std_cov_std": 3.076323302439434,
+        "min_cov_mean": 24.09090909090909,
+        "min_cov_std": 22.686326751759598,
+        "max_cov_mean": 100.0,
+        "max_cov_std": 0.0,
+        "avg_steps_mean": 383.706,
+        "avg_steps_std": 4.710272178972252,
+        "full_rates": [
+          6.0,
+          9.0,
+          8.0,
+          7.000000000000001,
+          11.0
+        ]
+      }
+    },
+    "20": {
+      "config": {
+        "size": 20,
+        "obs_quantity": 48,
+        "max_steps": 800
+      },
+      "runs": [
+        {
+          "full_rate": 0.0,
+          "avg_cov": 95.89772727272728,
+          "std_cov": 3.326489832757349,
+          "min_cov": 76.98863636363636,
+          "max_cov": 98.86363636363636,
+          "avg_steps": 800.0
+        },
+        {
+          "full_rate": 0.0,
+          "avg_cov": 94.74715909090908,
+          "std_cov": 9.488593409674143,
+          "min_cov": 21.875,
+          "max_cov": 99.14772727272727,
+          "avg_steps": 800.0
+        },
+        {
+          "full_rate": 0.0,
+          "avg_cov": 94.35511363636363,
+          "std_cov": 9.819412719426866,
+          "min_cov": 15.340909090909092,
+          "max_cov": 99.43181818181817,
+          "avg_steps": 800.0
+        },
+        {
+          "full_rate": 0.0,
+          "avg_cov": 95.30113636363635,
+          "std_cov": 5.891092015432921,
+          "min_cov": 65.3409090909091,
+          "max_cov": 99.7159090909091,
+          "avg_steps": 800.0
+        },
+        {
+          "full_rate": 1.0,
+          "avg_cov": 95.73011363636365,
+          "std_cov": 5.170057271201162,
+          "min_cov": 63.63636363636363,
+          "max_cov": 100.0,
+          "avg_steps": 799.68
+        }
+      ],
+      "aggregated": {
+        "full_rate_mean": 0.2,
+        "full_rate_std": 0.4,
+        "avg_cov_mean": 95.20625,
+        "avg_cov_std": 0.5825418306904175,
+        "std_cov_mean": 6.739129049698488,
+        "std_cov_std": 2.5248746992806987,
+        "min_cov_mean": 48.63636363636364,
+        "min_cov_std": 25.030585629228668,
+        "max_cov_mean": 99.43181818181817,
+        "max_cov_std": 0.401765216583268,
+        "avg_steps_mean": 799.9359999999999,
+        "avg_steps_std": 0.12800000000002001,
+        "full_rates": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      }
+    }
+  }
+}

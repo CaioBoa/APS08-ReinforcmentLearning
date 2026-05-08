@@ -1,0 +1,226 @@
+{
+  "metadata": {
+    "version": "v4",
+    "timestamp": "20260508_192455",
+    "model_paths": {
+      "5": "data/ppo_cpp_v4_20_50_2400_3000000_20260508_181233.zip",
+      "10": "data/ppo_cpp_v4_20_50_2400_3000000_20260508_181233.zip",
+      "20": "data/ppo_cpp_v4_20_50_2400_3000000_20260508_181233.zip"
+    },
+    "episodes_per_run": 100,
+    "runs": 5,
+    "deterministic": false
+  },
+  "phases": {
+    "5": {
+      "config": {
+        "size": 5,
+        "obs_quantity": 3,
+        "max_steps": 100
+      },
+      "runs": [
+        {
+          "full_rate": 99.0,
+          "avg_cov": 99.95454545454545,
+          "std_cov": 0.452267016866645,
+          "min_cov": 95.45454545454545,
+          "max_cov": 100.0,
+          "avg_steps": 30.34
+        },
+        {
+          "full_rate": 98.0,
+          "avg_cov": 99.9090909090909,
+          "std_cov": 0.6363636363636359,
+          "min_cov": 95.45454545454545,
+          "max_cov": 100.0,
+          "avg_steps": 31.75
+        },
+        {
+          "full_rate": 99.0,
+          "avg_cov": 99.9090909090909,
+          "std_cov": 0.9045340337332912,
+          "min_cov": 90.9090909090909,
+          "max_cov": 100.0,
+          "avg_steps": 29.69
+        },
+        {
+          "full_rate": 98.0,
+          "avg_cov": 99.86363636363637,
+          "std_cov": 1.0072054457345607,
+          "min_cov": 90.9090909090909,
+          "max_cov": 100.0,
+          "avg_steps": 30.86
+        },
+        {
+          "full_rate": 100.0,
+          "avg_cov": 100.0,
+          "std_cov": 0.0,
+          "min_cov": 100.0,
+          "max_cov": 100.0,
+          "avg_steps": 29.93
+        }
+      ],
+      "aggregated": {
+        "full_rate_mean": 98.8,
+        "full_rate_std": 0.7483314773547882,
+        "avg_cov_mean": 99.92727272727272,
+        "avg_cov_std": 0.04635472285084092,
+        "std_cov_mean": 0.6000740265396265,
+        "std_cov_std": 0.35824700241402596,
+        "min_cov_mean": 94.54545454545455,
+        "min_cov_std": 3.4015067152490386,
+        "max_cov_mean": 100.0,
+        "max_cov_std": 0.0,
+        "avg_steps_mean": 30.514,
+        "avg_steps_std": 0.7345365886053598,
+        "full_rates": [
+          99.0,
+          98.0,
+          99.0,
+          98.0,
+          100.0
+        ]
+      }
+    },
+    "10": {
+      "config": {
+        "size": 10,
+        "obs_quantity": 12,
+        "max_steps": 600
+      },
+      "runs": [
+        {
+          "full_rate": 97.0,
+          "avg_cov": 99.96590909090908,
+          "std_cov": 0.19384911487763598,
+          "min_cov": 98.86363636363636,
+          "max_cov": 100.0,
+          "avg_steps": 151.83
+        },
+        {
+          "full_rate": 98.0,
+          "avg_cov": 99.95454545454545,
+          "std_cov": 0.3181818181818179,
+          "min_cov": 97.72727272727273,
+          "max_cov": 100.0,
+          "avg_steps": 153.12
+        },
+        {
+          "full_rate": 99.0,
+          "avg_cov": 99.98863636363636,
+          "std_cov": 0.11306675421666125,
+          "min_cov": 98.86363636363636,
+          "max_cov": 100.0,
+          "avg_steps": 146.3
+        },
+        {
+          "full_rate": 99.0,
+          "avg_cov": 99.98863636363636,
+          "std_cov": 0.11306675421666128,
+          "min_cov": 98.86363636363636,
+          "max_cov": 100.0,
+          "avg_steps": 141.88
+        },
+        {
+          "full_rate": 98.0,
+          "avg_cov": 99.97727272727272,
+          "std_cov": 0.15909090909090903,
+          "min_cov": 98.86363636363636,
+          "max_cov": 100.0,
+          "avg_steps": 150.84
+        }
+      ],
+      "aggregated": {
+        "full_rate_mean": 98.2,
+        "full_rate_std": 0.7483314773547882,
+        "avg_cov_mean": 99.975,
+        "avg_cov_std": 0.013252163397375817,
+        "std_cov_mean": 0.17945107011673708,
+        "std_cov_std": 0.0757387814843539,
+        "min_cov_mean": 98.63636363636364,
+        "min_cov_std": 0.45454545454545037,
+        "max_cov_mean": 100.0,
+        "max_cov_std": 0.0,
+        "avg_steps_mean": 148.79400000000004,
+        "avg_steps_std": 4.150689581262375,
+        "full_rates": [
+          97.0,
+          98.0,
+          99.0,
+          99.0,
+          98.0
+        ]
+      }
+    },
+    "20": {
+      "config": {
+        "size": 20,
+        "obs_quantity": 50,
+        "max_steps": 2400
+      },
+      "runs": [
+        {
+          "full_rate": 99.0,
+          "avg_cov": 99.9857142857143,
+          "std_cov": 0.1421410624438024,
+          "min_cov": 98.57142857142858,
+          "max_cov": 100.0,
+          "avg_steps": 607.62
+        },
+        {
+          "full_rate": 97.0,
+          "avg_cov": 99.96000000000001,
+          "std_cov": 0.29421635798527995,
+          "min_cov": 97.14285714285714,
+          "max_cov": 100.0,
+          "avg_steps": 645.92
+        },
+        {
+          "full_rate": 100.0,
+          "avg_cov": 100.0,
+          "std_cov": 0.0,
+          "min_cov": 100.0,
+          "max_cov": 100.0,
+          "avg_steps": 574.8
+        },
+        {
+          "full_rate": 100.0,
+          "avg_cov": 100.0,
+          "std_cov": 0.0,
+          "min_cov": 100.0,
+          "max_cov": 100.0,
+          "avg_steps": 606.54
+        },
+        {
+          "full_rate": 99.0,
+          "avg_cov": 99.99428571428571,
+          "std_cov": 0.056856424977520706,
+          "min_cov": 99.42857142857143,
+          "max_cov": 100.0,
+          "avg_steps": 676.96
+        }
+      ],
+      "aggregated": {
+        "full_rate_mean": 99.0,
+        "full_rate_std": 1.0954451150103321,
+        "avg_cov_mean": 99.988,
+        "avg_cov_std": 0.014944796377850065,
+        "std_cov_mean": 0.09864276908132061,
+        "std_cov_std": 0.11076824503425707,
+        "min_cov_mean": 99.02857142857144,
+        "min_cov_std": 1.0781692722350409,
+        "max_cov_mean": 100.0,
+        "max_cov_std": 0.0,
+        "avg_steps_mean": 622.368,
+        "avg_steps_std": 35.399793445725095,
+        "full_rates": [
+          99.0,
+          97.0,
+          100.0,
+          100.0,
+          99.0
+        ]
+      }
+    }
+  }
+}
